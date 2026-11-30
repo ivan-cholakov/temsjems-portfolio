@@ -1,5 +1,10 @@
+import type { Metadata } from "next";
 import { HomeCanvas } from "@/components/HomeCanvas";
 import { personSchema, websiteSchema } from "@/lib/structured-data";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   const jsonLd = [websiteSchema(), personSchema()];
