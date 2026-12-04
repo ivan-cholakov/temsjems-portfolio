@@ -406,6 +406,20 @@ export const PROJECTS: Project[] = [
     width: 2000,
     height: 2500,
   },
+  {
+    slug: "the-fabric-of-letting-go",
+    title: "The Fabric of Letting Go",
+    series: "the-fabric-of",
+    size: "63 × 63 cm",
+    year: "2026",
+    medium: "Linocut on reclaimed polypropylene sack, thread, branches",
+    partOf: "Part IV of the polyptych “The Fabric of”",
+    exhibited: [],
+    body: null,
+    image: "/art/work/the-fabric-of-letting-go.webp",
+    width: 2000,
+    height: 2500,
+  },
   // ── Ex libris ──
   {
     slug: "spirit-of-the-stage",
